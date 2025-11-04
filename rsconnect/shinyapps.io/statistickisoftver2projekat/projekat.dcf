@@ -1,0 +1,12 @@
+name: projekat
+title: projekat
+username: statistickisoftver2projekat
+account: statistickisoftver2projekat
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 10009381
+bundleId: 7734733
+url: https://statistickisoftver2projekat.shinyapps.io/projekat/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
